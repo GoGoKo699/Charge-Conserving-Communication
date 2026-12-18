@@ -77,7 +77,7 @@ $$
 \mu_K=2\cos\frac{\pi}{2K-1}.
 $$
 
-For $K\geq3$ the rate exceeds one. A rank-$R$ maximally entangled target requires a number of interactive transmissions logarithmic in $R$, with leading base $\mu_K$. For $K=2$, the only interior charge is 1, so the same interior branching mechanism is absent: the boundary rank constraints instead allow only linear growth. The precise theorem, error convention, and construction are in the [scientific account](../science/04-consequences.md).
+For $K\geq3$ the rate exceeds one. A maximally entangled target of rank $R$ requires a number of interactive transmissions logarithmic in $R$, with leading base $\mu_K$. For $K=2$, the only interior charge is 1, so the same interior branching mechanism is absent: the boundary rank constraints instead allow only linear growth. The precise theorem, error convention, and construction are in the [scientific account](../science/04-consequences.md).
 
 ## 5. Where the textbook ends and the research begins
 

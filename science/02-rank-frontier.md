@@ -82,7 +82,7 @@ The model allows a sufficient number of local initially vacant occupancy modes, 
 For a maximally entangled pure target of Schmidt rank $R$ with B charge $j$ fixed in the interior, each of its $R$ squared Schmidt coefficients is $1/R$. The exact finite frontier simplifies to
 
 $$
-F^*(q)=\min\left\{1,\frac{M_{K,j}(q)}{R}\right\},
+F^*(q)=\min(1,\frac{M_{K,j}(q)}{R}),
 $$
 
 where

@@ -4,7 +4,7 @@
 
 ## Direction matters
 
-An A-to-B protocol with no reverse transmissions, initial B charge $b$, and final B charge $j$ sends a register in its weight-$w$ sector, where $w=j-b$. The carrier sector has dimension $\binom{q}{w}$. In an interior target sector the optimum over initial allocations is thus
+An A-to-B protocol with no reverse transmissions, initial B charge $b$, and final B charge $j$ sends a register in its sector of weight $w$, where $w=j-b$. The carrier sector has dimension $\binom{q}{w}$. In an interior target sector the optimum over initial allocations is thus
 
 ```math
 M_{A\to B}(q,j)=\max_{0\leq w\leq j}\binom{q}{w}.
@@ -18,7 +18,7 @@ For $K=3$, $j=1$, the directions separately have linear and square-root cost; th
 
 An interior sector lets each processor retain an orthogonal prefix label in the position of a particle. With two excitations there is only one interior sector: changing the local charge split must visit a vacuum boundary, where one side loses its local degeneracy. With three excitations there are two interior sectors $j=1,2$. Opposite-direction transfers can branch between them without either side becoming vacuum. Allowed histories accumulate exponentially many orthogonal correlations while conserving exactly the same total charge.
 
-For larger fixed $K$, the interior charge space is a path of $K-1$ vertices. The norm of the one-direction addition matrix gives the rate. The base $\mu_K$ increases toward the unrestricted value 2. This compares fixed-$K$ exponents, not a bound uniform in a growing-$K$ regime; constants depend on charge budget.
+For larger fixed $K$, the interior charge space is a path of $K-1$ vertices. The norm of the one-direction addition matrix gives the rate. The base $\mu_K$ increases toward the unrestricted value 2. This compares exponents for fixed $K$, not a bound uniform in a regime where $K$ grows; constants depend on charge budget.
 
 ## A small exact example
 
@@ -26,6 +26,6 @@ For three excitations the maximum central rank across initial allocations and di
 
 ## Costs not optimized
 
-The construction stores labels in occupied modes with spectator excitations. At most $R$ selected prefixes are active per level for a rank-$R$ target. Local modes, plus spectator and carrier modes, and local coherent rotations and controlled transfers implement the abstract sector isometries. These local resources can be much larger than the logarithmic number of transmissions; the law does not assert small local width, low depth or hardware advantage.
+The construction stores labels in occupied modes with spectator excitations. At most $R$ selected prefixes are active per level for a target of rank $R$. Local modes, plus spectator and carrier modes, and local coherent rotations and controlled transfers implement the abstract sector isometries. These local resources can be much larger than the logarithmic number of transmissions; the law does not assert small local width, low depth or hardware advantage.
 
 Providing neutral coherent degrees, a charge reservoir or shared entanglement changes the model. Requiring carrier hardware to return to its original owner or limiting local couplings can increase costs. None of these is covered by the fixed-charge communication theorem.
