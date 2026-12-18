@@ -4,10 +4,10 @@
 
 Write $j$ for the excitation number in processor B, so processor A has $K-j$ excitations. Because the total number $K$ is fixed, any pure joint state has a Schmidt decomposition arranged by local charge,
 
-$$
+```math
 |\Psi\rangle=\sum_{j=0}^{K}\sum_{i=1}^{r_j}
 \sqrt{p_{j,i}}\,|a_{K-j,i}\rangle|b_{j,i}\rangle.
-$$
+```
 
 The $p_{j,i}$ are squared Schmidt coefficients and sum to one. In each local sector the vectors are orthonormal. We call $r_j$ the charge-resolved Schmidt rank, with $r_j=0$ for an absent sector. The total Schmidt rank is the sum of the sector ranks. Vacuum is one-dimensional on each processor, even if the processor has arbitrarily many occupancy-qubit modes. Consequently,
 
@@ -25,15 +25,15 @@ Consider a carrier sent from A to B, with its occupation basis labelled $0,1$. A
 
 In the sender's vectors, decompose the carrier into its two occupation components. For a specified component the remaining sender vectors are obtained by a local linear map. Thus each contributing old Schmidt term supplies at most one product term to the specified new charge sector. Combining both contributions and using the unique vacuum gives
 
-$$
+```math
 r'_j\leq \min\{c_j,r_j+r_{j-1}\},
-$$
+```
 
 where $c_0=c_K=1$ and no cap is applied to interior $c_j$; unavailable ranks are zero. The reverse transfer has the analogous bound
 
-$$
+```math
 r'_j\leq \min\{c_j,r_j+r_{j+1}\}.
-$$
+```
 
 Equivalently the interior recurrence is addition with the adjacent sector, and the two extremes are truncated to one. These inequalities count the transfer itself, even when the carrier is always vacuum. The carrier is included in the recipient's charge when crossing the bipartition.
 
@@ -43,10 +43,10 @@ Local clocks, classical messages and conditional local gates are not exceptions 
 
 Let $b$ be the initial charge of B, so the definite-charge product input has rank vector $e_b$, with just one entry equal to one. For a direction word $s=(s_1,\ldots,s_q)$, set $s_t=+1$ for A to B and $s_t=-1$ for B to A. Define a capacity vector $C(b,s)$ by starting at $C_j^{(0)}=\delta_{j,b}$ and iterating
 
-$$
+```math
 C_j^{(t+1)}=
 \min\{c_j,C_j^{(t)}+C_{j-s_{t+1}}^{(t)}\}.
-$$
+```
 
 The convention outside $0,\ldots,K$ is zero. This update is monotone in each input rank. Therefore the actual final ranks are bounded componentwise by $C(b,s)$, including in any live classical branch. Unlike the rank inequality alone, $C$ is entirely classical and can be evaluated for a given word without simulating quantum states.
 
@@ -68,10 +68,10 @@ $$
 
 Suppose we may choose initial allocation and send directions, with a hard cap of $q$ transfers, and have sufficient local occupancy modes. The exact optimum, including adaptive classical protocols, is
 
-$$
+```math
 F^*(q)=\max_{0\leq b\leq K,\,s\in\{+1,-1\}^q}
 \sum_{j=0}^{K}W_j(C_j(b,s)).
-$$
+```
 
 The upper bound holds in every transcript for the particular initial allocation and direction word. An adaptive protocol is a mixture of those branches, and pure-target squared fidelity is linear in the output density operator. It cannot outperform the maximum. Words shorter than $q$ can be padded with vacuum transfers; equivalently, the capacity update never decreases an entry. A deterministic direction word attaining the maximum has a coherent construction. If the initial allocation is prescribed, omit the maximum over $b$.
 
@@ -97,20 +97,20 @@ This characterizes the minimum hard cap required for *any* prescribed squared fi
 
 Let $m=K-1$, define the interior rank vector $x=(r_1,\ldots,r_m)^T$, and let $L=I+S$, where $S$ is the lower shift on $m$ components. The reverse direction uses $L^T$. Each step satisfies either $x'\leq Lx+e_1$ or $x'\leq L^Tx+e_m$ componentwise. The extra unit vector bounds the contribution from a vacuum endpoint. Since the entries are nonnegative, the Euclidean norm satisfies
 
-$$
+```math
 \|x'\|_2\leq \mu_K\|x\|_2+1,
 \qquad
 \mu_K=\|L\|_2=2\cos\frac{\pi}{2K-1}.
-$$
+```
 
 For completeness, $L^TL$ is tridiagonal with off-diagonal entries one and diagonal entries two except the last, which is one. The eigenvector components may be chosen as $v_\ell=\sin(\ell\theta)$, $1\leq\ell\leq m$. The boundary conditions are $v_0=0$ and $v_{m+1}=-v_m$. The resulting $m$ angles are $\theta=2\pi a/(2m+1)$, for $a=1,\ldots,m$. The corresponding eigenvalues are $2+2\cos\theta$. The largest singular value of $L$ is therefore $2\cos(\pi/(2m+1))$, as used above.
 
 For $K\geq3$, $\mu_K>1$, and iteration from a product input gives
 
-$$
+```math
 \|x^{(q)}\|_2\leq
 \mu_K^q+\frac{\mu_K^q-1}{\mu_K-1}.
-$$
+```
 
 At fixed $K$, the right hand side is bounded by a constant times $\mu_K^q$. This upper bound covers every direction word and does not require directions to alternate.
 

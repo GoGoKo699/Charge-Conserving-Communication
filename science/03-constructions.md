@@ -6,9 +6,9 @@ The task is to prepare a pure bipartite target of total excitation number $K$ us
 
 Fix an initial B charge $b$ and a word of $q$ directions. At each step a history records the previous charge and the occupation $u$ of the transmitted carrier. If the direction is $s=+1$ from A to B or $s=-1$ from B to A, then
 
-$$
+```math
 j'=j+su,\qquad u\in\{0,1\}.
-$$
+```
 
 Only children with $0\leq j'\leq K$ are valid. A move with $u=1$ is allowed only if the sender has at least one excitation.
 
@@ -23,9 +23,9 @@ At an endpoint only one prefix can be encoded because one side is in its vacuum.
 
 Choose any subset of the terminal histories. The histories can have different final charges. Delete every prefix with no selected descendant, proceeding backwards through the tree. Associate each selected terminal history $h$ with a nonnegative squared amplitude $w_h$, normalized to sum to one. Prefix $p$ has mass
 
-$$
+```math
 m(p)=\sum_{h\,\text{descends from}\,p}w_h.
-$$
+```
 
 On a prefix with nonzero mass, branch to a selected child $pu$ with amplitude $\sqrt{m(pu)/m(p)}$. The product of the branching factors along the root-to-leaf path is $\sqrt{w_h}$. Pruning earlier dead prefixes does not invalidate any charge condition and preserves the endpoint constraint.
 
@@ -37,10 +37,10 @@ For charge $n=0$ there is precisely one mode state, the vacuum. At any given ste
 
 The state immediately after step $t$ is intended to be a coherent sum over retained prefixes,
 
-$$
+```math
 |\Psi_t\rangle=\sum_p\sqrt{m(p)}\,
 |p;K-j(p)\rangle_A|p;j(p)\rangle_B.
-$$
+```
 
 The initial product state is the single empty-prefix term, which needs no entangled resource.
 
@@ -48,13 +48,13 @@ The initial product state is the single empty-prefix term, which needs no entang
 
 Suppose A sends to B. Append one vacuum carrier to A. For a prefix $p$ with sender charge $n=K-j(p)$, A performs the local map
 
-$$
+```math
 |p;n\rangle|0\rangle_c
 \longmapsto
 \sum_{u:\,pu\,\text{selected}}
 \sqrt{\frac{m(pu)}{m(p)}}\,
 |pu;n-u\rangle|u\rangle_c .
-$$
+```
 
 Terms with a zero mass are omitted. The total charge on A plus the carrier is still $n$. Distinct inputs in one charge sector have orthogonal outputs: if the remaining sender charge is positive they carry distinct child labels, while a sender vacuum can occur for at most one retained child at that step. Orthogonality of the transmitted occupation also separates different $u$. The coefficients give unit norm. The map is therefore an isometry on the populated input subspace of each charge sector, and it extends to a unitary there by completing orthonormal bases. The whole extension is charge conserving.
 
@@ -108,9 +108,9 @@ Unchosen child amplitudes can be set to zero. The two register banks can be reus
 
 For ideal all-to-all local gates, a controlled exchange rotation may be synthesized using ordinary occupation-preserving exchange rotations and diagonal two-qubit phases. To see the control, let $R_{ab}(\theta)$ act by the real rotation of angle $\theta$ on the single-occupation subspace of rails $a,b$, and act as identity on $00,11$. A controlled phase on the control rail $c$ and rail $a$ conjugates $R_{ab}(\theta)$ to its inverse when $c$ is occupied. The product
 
-$$
+```math
 R_{ab}(\theta)\,CZ_{ca}\,R_{ab}(-\theta)\,CZ_{ca}
-$$
+```
 
 therefore gives identity when the control is vacant and $R_{ab}(2\theta)$ when it is occupied, up to the stated chosen rotation convention. At a swap angle the potential sign of the exchange can be adjusted by a charge-diagonal phase; the action on doubly occupied or vacant rail pairs remains consistent. These operations preserve excitation on every local branch. Arbitrary target-state basis conversion may require more local gates; no claim of efficient synthesis for an arbitrary supplied basis follows.
 

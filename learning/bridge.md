@@ -63,11 +63,11 @@ The interior rank vector has $K-1$ entries. Its one-direction update matrix is a
 
 At $K=3$ this is especially transparent:
 
-$$
+```math
 L=\begin{pmatrix}1&0\\1&1\end{pmatrix},
 \qquad
 L^TL=\begin{pmatrix}2&1\\1&1\end{pmatrix}.
-$$
+```
 
 Alternating two messages gives a path-count matrix whose largest eigenvalue is $(3+\sqrt5)/2$. Its square root is the golden ratio $\varphi=(1+\sqrt5)/2$. Hence the number of accessible returning interior histories grows at rate $\varphi$ per message, up to constant factors at fixed charge. This is a growth law, not the assertion that every direction string is optimal at finite cost. The full capped recurrence gives the exact three-excitation maximum $L_q-1$ for $q\geq2$, where the Lucas numbers begin 2, 1 and each next number is the sum of the previous two. The endpoint saturation proof is in the [rank frontier](../science/02-rank-frontier.md#exact-finite-result-for-three-excitations).
 
