@@ -1,0 +1,23 @@
+# Charge-Conserving Communication
+
+> Fixed total excitation number changes the rate at which physical occupancy-qubit transfers generate Schmidt rank. With two excitations the communication cost is linear; with three or more fixed excitations it is logarithmic.
+
+## Scientific routes
+- [README](README.md): question, main results, scope and reader routes.
+- [Model](science/01-model.md): physical inventory, carrier, target, error and hard cap.
+- [Rank frontier](science/02-rank-frontier.md): charge-sector ranks, finite recurrence, all-branch converse, asymptotic and exact three-excitation laws.
+- [Constructions](science/03-constructions.md): coherent history selection and charge-preserving isometries.
+- [Consequences](science/04-consequences.md): directional communication, two-versus-three excitation transition, finite example and cost interpretation.
+- [Related work](references/README.md): unrestricted generation, superselection rules and distributed preparation.
+- [Verification](verification/README.md): finite checks and their limitations.
+
+## Learning routes
+- [Educational bridge](learning/bridge.md) and [learning route](learning/README.md): John Watrous, The Theory of Quantum Information (2018).
+- [Thirty milestones](learning/milestones.md): project-defined questions, understanding targets, dependencies and sources.
+
+## Essential distinctions
+- All physical carrier transmissions count (including vacuum and reverse sends).
+- The vacuum sector is unique; all coherent memory consists of physical occupancy modes.
+- All-trial squared fidelity and hard communication cap are distinct from heralded or expected-count tasks.
+- The finite frontier, one-way compression and fixed-sector asymptotic law have different exact statements.
+- Local width, execution time and local gate count are separate resources; no generic efficient hardware implementation is inferred.
