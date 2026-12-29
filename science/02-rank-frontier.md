@@ -91,7 +91,7 @@ $$
 M_{K,j}(q)=\max_{b,s}C_j(b,s).
 $$
 
-This characterizes the minimum hard cap required for *any* prescribed squared fidelity $1-\epsilon$, for $0\leq\epsilon\lt1$: it is the smallest $q$ with $M_{K,j}(q)\geq\lceil(1-\epsilon)R\rceil$. The exact finite optimum can be computed by exploring all direction words and using the capped recurrence; exhaustive exploration is not claimed efficient as a function of $q$. We next derive a sharp asymptotic evaluation without enumerating words.
+This characterizes the minimum hard cap required for *any* prescribed squared fidelity $1-\epsilon$, for $0\leq\epsilon\lt1$: it is the smallest $q$ with $M_{K,j}(q)\geq\lceil(1-\epsilon)R\rceil$. For $K\ge3$ the [exact finite optimum](05-exact-optimum.md) equals the same number $U_1(q)$ for each interior $j$. The sorted sums recurrence computes it in $O(Kq)$ additions and the construction supplies an optimal schedule. The following spectral argument determines its asymptotic growth.
 
 ## 5. Interaction law for three or more excitations
 

@@ -206,10 +206,10 @@ The educational anchor is John Watrous, [*The Theory of Quantum Information*](ht
 
 ### 29. The exponential interaction separation and finite examples
 
-- **Question:** What changes physically when the total charge rises from two to three?
-- **Understanding target:** Explain why the three-excitation interior has two accessible charges and golden-ratio growth, why additional fixed excitations change the growth base, and why the best one-way rank is limited by a fixed-weight carrier sector. Explain the exact three-excitation Lucas law and distinguish it from merely alternating interior histories.
+- **Question:** What changes physically when the total charge rises from two to three, and how can we optimize a finite schedule at larger inventories?
+- **Understanding target:** Explain why the three-excitation interior has two accessible charges and golden-ratio growth, why additional fixed excitations change the growth base, and why the best one-way rank is limited by a fixed-weight carrier sector. Explain the exact three-excitation Lucas law and distinguish it from merely alternating interior histories. Derive the sorted rank bound by intersecting a set with its translate. Trace a schedule attaining it at one requested charge, including how reflection changes the initial split and every direction.
 - **Dependencies and connection:** 19–28; synthesizes the linear/logarithmic transition and directionality comparison; checks representative finite cases against the theory.
-- **Sources:** [Consequences](../science/04-consequences.md); [exact rank law](../science/02-rank-frontier.md#exact-finite-result-for-three-excitations); [verification](../verification/README.md).
+- **Sources:** [Consequences](../science/04-consequences.md); [exact rank law](../science/02-rank-frontier.md#exact-finite-result-for-three-excitations), [finite optimization](../science/05-exact-optimum.md), [bridge, section 5](bridge.md) and [verification](../verification/README.md).
 
 ### 30. Scope, communication accounting, and scientific synthesis
 

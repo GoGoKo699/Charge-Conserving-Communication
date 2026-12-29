@@ -79,7 +79,19 @@ $$
 
 For $K\geq3$ the rate exceeds one. A maximally entangled target of rank $R$ requires a number of interactive transmissions logarithmic in $R$, with leading base $\mu_K$. For $K=2$, the only interior charge is 1, so the same interior branching mechanism is absent: the boundary rank constraints instead allow only linear growth. The precise theorem, error convention, and construction are in the [scientific account](../science/04-consequences.md).
 
-## 5. Where the textbook ends and the research begins
+## 5. From a growth rate to an optimal schedule
+
+The spectral norm tells us how fast ranks can grow. At a fixed budget it still matters where that growth appears. Take $K=6$ and $q=8$. Starting with charge zero at B, seven forward sends and one reverse send produce
+
+$$
+(1,28,56,70,56,22,1).
+$$
+
+Charge three has rank 70, but what if the target charge is one? Start B at five and send eight times from B to A. Exactly four of these carriers must be occupied. All such histories stay between charges one and five. They give rank $\binom84=70$ at charge one. For any eight directions, allowing every charge on the integer line would give a shifted Pascal row. Its largest entry is also 70, so the second schedule is optimal.
+
+Now try $K=3$ and six sends. The free Pascal bound gives 20. The vacuum caps reduce the optimum to 17. To sharpen the bound, order all coordinates by rank, including the endpoints, and add the largest $k$. Trace the $k$ selected sites back one transmission. The two sets of parents overlap in at most $k-1$ sites. For instance, two consecutive sites have one common parent and three distinct parents altogether. Their updated sum is at most the old largest entry plus the old three largest entries. The [exact finite optimum](../science/05-exact-optimum.md) generalizes this inequality and shows how to attain the final one-site bound with one common direction at each step.
+
+## 6. Where the textbook ends and the research begins
 
 The imported tools are Schmidt decomposition, rank subadditivity, local operations, fidelity and spectral norms. The project applies these tools to a different communication model and makes a more specific claim:
 
