@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'fa7e50c2747c57896b3f3d0f92d09d3b78f0f0f6'
+      CAPTURE_REVISION: 'f4adc7c2d2c4530a925ce4f3e874ffd2103af2f2'
       PROOF_PAGE: 'science/05-exact-optimum.md'
     steps:
       - name: Check out validation helper source
