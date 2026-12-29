@@ -1,6 +1,6 @@
 # Model and exact claims
 
-[Home](../README.md) · [Rank frontier](02-rank-frontier.md) · [Constructions](03-constructions.md) · [Consequences](04-consequences.md)
+[Home](../README.md) · [Rank frontier](02-rank-frontier.md) · [Constructions](03-constructions.md) · [Consequences](04-consequences.md) · [Exact finite optimum](05-exact-optimum.md)
 
 ## Physical task and resources
 
@@ -37,6 +37,8 @@ C'_j=\min\{c_j,C_j+C_{j+1}\}\quad(B\to A)
 ```
 
 where $c_0=c_K=1$, interior caps are infinite, and out-of-range entries are zero. Optimal squared fidelity for a fixed initial allocation and schedule is the sum of the largest $C_j$ target Schmidt weights in each sector. Optimize over initial allocations and schedules to obtain the hard-cap optimum even with classical adaptation.
+
+For $K\ge3$ and any one prescribed interior sector $j$, the [exact finite optimum](05-exact-optimum.md) computes $M_{K,j}(q)=\max_{b,s} C_j(b,s)$ using $O(Kq)$ additions, where $s$ ranges over direction schedules of length $q$. This maximum is independent of $j$. Its attaining allocation and schedule can depend on $j$, so a target spanning multiple sectors still requires the joint fidelity optimization.
 
 An interior fixed-charge maximally entangled state of rank $R$ has weights $1/R$ in sector $j$. Required rank for fidelity at least $1-\varepsilon$ is $\lceil(1-\varepsilon)R\rceil$. With two excitations the maximum interior rank is $\max(1,q)$; exact nontrivial rank $R\geq2$ requires $q=R$. With fixed $K\geq3$ and fixed interior $j$, rank grows within constant factors of $\mu_K^q$, where
 

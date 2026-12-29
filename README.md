@@ -18,6 +18,8 @@ A physical qubit crossing the cut carries zero or one excitation. There is no ot
 
 The finite rank recurrence adds neighboring charge-sector Schmidt ranks when a carrier crosses the cut, but caps the vacuum boundaries at one. It gives an exact fidelity characterization for any direction schedule. Coherently labelled charge histories attain the capacities. By contrast, one-way A-to-B communication with final B charge $j$ requires a power-law $\Theta(R^{1/j})$ number of transmissions.
 
+**Which direction schedule is best at a given budget?** For every $K\ge3$ and freely chosen initial allocation, the [exact finite optimum](science/05-exact-optimum.md) is the same for each requested interior charge. A recurrence on sums of the largest ranks computes it in $O(Kq)$ additions. The proof gives a schedule for the chosen charge. At $K=3$ and $q=6$ the optimum is 17, even though unrestricted Pascal growth would predict 20.
+
 ## Read the science
 
 | Question | Scientific account |
@@ -26,6 +28,7 @@ The finite rank recurrence adds neighboring charge-sector Schmidt ranks when a c
 | How are the finite and asymptotic limits proved? | [Rank frontier](science/02-rank-frontier.md) |
 | How are the ranks attained by conserving operations? | [Coherent constructions](science/03-constructions.md) |
 | What changes between one-way and interactive communication? | [Consequences](science/04-consequences.md) |
+| How do I optimize the schedule for a single sector? | [Exact finite optimum](science/05-exact-optimum.md) |
 | What comes from earlier work? | [Related work](references/README.md) and [bibliography](references/bibliography.bib) |
 
 ## Learn the project
@@ -36,9 +39,10 @@ The educational anchor is John Watrous, *The Theory of Quantum Information* (201
 
 ```bash
 python3 verification/verify.py
+python3 verification/optimum.py
 ```
 
-The standard-library suite checks small direction schedules, weighted history realizations, one-way binomial ranks and the matrix growth laws. See [verification](verification/README.md). General claims rest on the analytical proofs, not finite enumeration.
+The standard-library suite checks small direction schedules, weighted history realizations, one-way binomial ranks and the matrix growth laws, plus the new schedule formula. See [verification](verification/README.md). General claims rest on the analytical proofs, not finite enumeration.
 
 ## Scope
 

@@ -8,8 +8,9 @@
 - [Rank frontier](science/02-rank-frontier.md): charge-sector ranks, finite recurrence, all-branch converse, asymptotic and exact three-excitation laws.
 - [Constructions](science/03-constructions.md): coherent history selection and charge-preserving isometries.
 - [Consequences](science/04-consequences.md): directional communication, two-versus-three excitation transition, finite example and cost interpretation.
+- [Exact finite optimum](science/05-exact-optimum.md) gives the sorted rank bounds, O(Kq) algorithm, reflected schedules and proof for one prescribed interior sector.
 - [Related work](references/README.md): unrestricted generation, superselection rules and distributed preparation.
-- [Verification](verification/README.md): finite checks and their limitations.
+- [Verification](verification/README.md) covers the [history checks](verification/verify.py), [schedule and prefix checks](verification/optimum.py) and limitations.
 
 ## Learning routes
 - [Educational bridge](learning/bridge.md) and [learning route](learning/README.md): John Watrous, The Theory of Quantum Information (2018).
@@ -19,5 +20,6 @@
 - All physical carrier transmissions count (including vacuum and reverse sends).
 - The vacuum sector is unique; all coherent memory consists of physical occupancy modes.
 - All-trial squared fidelity and hard communication cap are distinct from heralded or expected-count tasks.
+- The best rank is independent of the requested interior sector when the initial split is free. Optimizing several sectors together can require a different schedule.
 - The finite frontier, one-way compression and fixed-sector asymptotic law have different exact statements.
 - Local width, execution time and local gate count are separate resources; no generic efficient hardware implementation is inferred.
