@@ -48,6 +48,12 @@ The standard-library suite checks small direction schedules, weighted history re
 
 All coherent degrees of freedom are occupancy qubits; vacuum has dimension one. Local operations conserve excitation number in every branch. Every physical transmission counts even when the carrier is vacuum, including reverse transmissions. All trials count; the cap is per branch, not an expected count. No initially shared entanglement, supplied charge reservoir or neutral coherent memory is available. Fixed total charge, target local charge and error precede the large-rank limit. Local width, gates and timing are separate resources.
 
+## How many excitations remove the communication penalty?
+
+With q transfers and K excitations, the optimal interior rank recovers the unrestricted central binomial benchmark precisely when K grows faster than √q, with an explicit limiting fraction at K proportional to √q.
+
+[Proof and scope](science/charge-window.md) · [Reproduce the calculation](verification/README.md#charge-window)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
