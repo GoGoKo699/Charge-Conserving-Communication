@@ -18,3 +18,9 @@ This route develops the mathematical and physical ideas needed to answer the que
 The milestone map records shared scientific understanding targets, not a personal assessment or completion log. The textbook supplies background; the charge-constrained communication law and its constructive proof belong to the scientific account.
 
 [Project overview](../README.md)
+
+## How many excitations remove the communication penalty?
+
+Why does a capped vacuum sector lead to reflection at one end of the recurrence and absorption at the other?
+
+[Starting result](../science/05-exact-optimum.md) · [Solution](../science/charge-window.md) · [Finite example](../verification/check_charge_window.py)

@@ -52,3 +52,7 @@ At time $`K`$ either choice of $`s`$ works by symmetry. All these intervals lie 
 **Steer to the desired output.** Expand the final singleton backwards through the last $`t`$ minus signs. After $`d`$ expansions all surviving intervals have center $`j+d/2`$ and lengths among $`d+1,d-1,\ldots`$ down to one or two. This follows by the same union and intersection identity with empty intervals omitted. Every interval is inside $`[j,j+d]\subseteq[1,K-1]`$, so no cap is used in these identities. At depth $`t`$ every center is $`C`$ and all lengths have the parity of $`m`$. Their sums are exactly the corresponding $`U_k(q-t)`$. Recombining gives $`U_1(q)`$, as claimed.
 
 [Coherent histories](03-constructions.md) realize these capacities by conserving local operations. The word can depend on the desired sector. The theorem neither maximizes all sectors on one word nor removes the joint optimization for a target spread over several charges. For example, at $`q=0`$ a single initial split cannot simultaneously fill two sectors. The complexity here counts computation of the optimum, separately from the local width needed to build the state.
+
+## How many excitations remove the communication penalty?
+
+With q transfers and K excitations, the optimal interior rank recovers the unrestricted central binomial benchmark precisely when K grows faster than √q, with an explicit limiting fraction at K proportional to √q. See the [derivation and assumptions](charge-window.md).

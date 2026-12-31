@@ -32,3 +32,23 @@ The prefix labels are not additional neutral coherent registers in this model: t
 - Without spatial cutoffs or vacuum caps the Pascal bound gives 20 at $K=3,q=6$, above the attainable 17. At $K=6,q=8,j=1$ taking seven forward sends then one reverse from initial charge zero gives 28. Starting at five and reversing all eight times gives 70.
 
 The second script ends with `Controls passed (20 vs 17, 28 vs 70).` The enumeration checks the optimization independently of the proposed schedule, while relying on the original vector update. The first script separately tests that update against explicit histories.
+
+## Charge window
+
+[Proof](../science/charge-window.md) · [Script](check_charge_window.py)
+
+Compares the integer optimum at 1,600 transfers to two dual series. The tolerance is a finite example, with no asserted rate of convergence.
+
+Run with Python 3.11 or later at the repository root, keeping assertions enabled.
+
+```bash
+python3 verification/check_charge_window.py
+```
+
+Expected output follows.
+
+```text
+0.5 0.02842 0.03605
+1.0 0.71597 0.73
+2.0 0.99926 0.99933
+```
